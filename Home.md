@@ -3,7 +3,8 @@ Proyecto hecho por Marc
 
 ## Disseny visual
 
-<img width="1018" height="630" alt="disseny" src="https://github.com/user-attachments/assets/fe011743-0183-49a0-8bc0-b2e51c48f659" />
+<img width="420" height="282" alt="disseny" src="https://github.com/user-attachments/assets/6cb40b2c-29a8-4115-926b-093ccb9089ba" />
+
 
 ```css
 body {
